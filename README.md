@@ -33,3 +33,6 @@ Add a practice issue to a project board and move it between statuses.
 
 ## Release practice
 Draft a release from a tag and describe the changes it includes.
+
+## Revert practice
+Merge a small practice change, then use Revert to open a pull request that undoes it.
