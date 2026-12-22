@@ -13,3 +13,6 @@ Inspect the Files changed tab and note any questions before merging a pull reque
 
 ## Draft pull request practice
 Open a pull request as a draft while work is in progress, then mark it ready for review.
+
+## Linking practice
+Reference an issue in a pull request description with a closing keyword, such as "Closes #1".
