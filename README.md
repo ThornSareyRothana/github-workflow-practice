@@ -9,3 +9,7 @@ Open an issue with a clear title and description, then close it when the task is
 
 ## Review practice
 Inspect the Files changed tab and note any questions before merging a pull request.
+
+
+## Draft pull request practice
+Open a pull request as a draft while work is in progress, then mark it ready for review.
