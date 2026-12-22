@@ -26,3 +26,7 @@ Edit the same line differently on two branches, merge one, then resolve the conf
 
 ## Milestone practice
 Create a milestone, assign a practice issue to it, and track its progress.
+
+
+## Project board practice
+Add a practice issue to a project board and move it between statuses.
