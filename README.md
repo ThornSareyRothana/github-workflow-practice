@@ -16,3 +16,6 @@ Open a pull request as a draft while work is in progress, then mark it ready for
 
 ## Linking practice
 Reference an issue in a pull request description with a closing keyword, such as "Closes #1".
+
+## Label practice
+Apply a label to a practice issue and filter the issue list by that label.
