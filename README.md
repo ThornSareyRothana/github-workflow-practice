@@ -22,3 +22,7 @@ Apply a label to a practice issue and filter the issue list by that label.
 
 ## Conflict practice
 Edit the same line differently on two branches, merge one, then resolve the conflict in the other before merging.
+
+
+## Milestone practice
+Create a milestone, assign a practice issue to it, and track its progress.
