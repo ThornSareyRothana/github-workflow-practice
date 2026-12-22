@@ -30,3 +30,6 @@ Create a milestone, assign a practice issue to it, and track its progress.
 
 ## Project board practice
 Add a practice issue to a project board and move it between statuses.
+
+## Release practice
+Draft a release from a tag and describe the changes it includes.
