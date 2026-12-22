@@ -36,3 +36,6 @@ Draft a release from a tag and describe the changes it includes.
 
 ## Revert practice
 Merge a small practice change, then use Revert to open a pull request that undoes it.
+
+## Pair programming practice
+Co-author a small change and merge the pull request.
